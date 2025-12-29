@@ -1,0 +1,24 @@
+{
+    "name": "guangyuyun/php-sdk",
+    "description": "PHP SDK for GuangYuYun API",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.2",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "GuangYuYun\\": "src/GuangYuYun/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "GuangYuYun\\Example\\": "examples/"
+        }
+    }
+}
+
